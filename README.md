@@ -1,7 +1,7 @@
 # SEO × GEO: Authority & Visibility Framework
 
 ![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-1.1.0-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
@@ -15,7 +15,7 @@
 
 Google AI Overviews. Perplexity. ChatGPT Search. Gemini.
 
-Ahrefs projects a 50% drop in organic traffic by 2026 for many content-driven businesses. Blue links are disappearing for informational and regulatory queries. This is not a hypothesis — it's happening this quarter.
+For a growing share of informational and regulatory queries, an AI-generated answer now sits above the blue links — or replaces them entirely. Users get the answer without clicking, and the brands named inside that answer win the trust. Click-through to classic organic results is falling for exactly the queries content-driven businesses used to rely on.
 
 The old model: **Publish → Pray → Repeat**
 The new model: **Build → Fortify → Monetize → Own**
@@ -46,8 +46,20 @@ A 4-layer operational system for building compounding, AI-resilient visibility:
 - **Founders and marketing leads** who want predictable, defensible revenue — not volatile traffic
 - **Agencies** building scalable playbooks for clients across industries
 
-→ **See niche-specific recommendations:** [`WHO-THIS-IS-FOR.md`](./WHO-THIS-IS-FOR.md)
-Covers: Financial Media, Fintech, Legal, SaaS, E-commerce, Healthcare, B2B Services, Media & Publishing, Investment Research — with individual pillar focus, keyword patterns, and unit economics notes for each.
+Full audience profiles and fit assessment → [`WHO-THIS-IS-FOR.md`](./WHO-THIS-IS-FOR.md)
+
+Niche-specific guides with pillar recommendations, Money-Intent examples, GEO tactics, and unit economics benchmarks:
+
+| Niche | Guide |
+|---|---|
+| Financial Media / Fintech | [`niches/financial-media-fintech.md`](./niches/financial-media-fintech.md) |
+| Legal / Compliance | [`niches/legal-compliance.md`](./niches/legal-compliance.md) |
+| SaaS / Developer Tools | [`niches/saas-developer-tools.md`](./niches/saas-developer-tools.md) |
+| E-commerce / Retail | [`niches/ecommerce-retail.md`](./niches/ecommerce-retail.md) |
+| Healthcare / MedTech | [`niches/healthcare-medtech.md`](./niches/healthcare-medtech.md) |
+| B2B Professional Services | [`niches/b2b-professional-services.md`](./niches/b2b-professional-services.md) |
+| HR Tech / Recruiting | [`niches/hr-tech-recruiting.md`](./niches/hr-tech-recruiting.md) |
+| Real Estate | [`niches/real-estate.md`](./niches/real-estate.md) |
 
 ---
 
@@ -65,6 +77,9 @@ Jump to the specific layer you need:
 
 ### Option C — Templates First
 Go straight to [`/templates`](./templates/) for ready-to-use documents you can adapt immediately.
+
+### Option D — Run an Audit With Your AI Agent
+Install the [`geo-audit`](./skills/geo-audit/) skill in Claude Code or another agent that supports `SKILL.md` skills. It checks how often AI assistants recommend a business, who they recommend instead, scores visibility out of 100, and writes a prioritised fix plan — in English, Spanish or Russian.
 
 ---
 
@@ -93,25 +108,6 @@ This framework is industry-agnostic by design. Every section includes `[NICHE]` 
 
 ---
 
-## Who Is This For?
-
-Full audience profiles and fit assessment → [`WHO-THIS-IS-FOR.md`](./WHO-THIS-IS-FOR.md)
-
-Niche-specific guides with pillar recommendations, Money-Intent examples, GEO tactics, and unit economics benchmarks:
-
-| Niche | Guide |
-|---|---|
-| Financial Media / Fintech | [`niches/financial-media-fintech.md`](./niches/financial-media-fintech.md) |
-| Legal / Compliance | [`niches/legal-compliance.md`](./niches/legal-compliance.md) |
-| SaaS / Developer Tools | [`niches/saas-developer-tools.md`](./niches/saas-developer-tools.md) |
-| E-commerce / Retail | [`niches/ecommerce-retail.md`](./niches/ecommerce-retail.md) |
-| Healthcare / MedTech | [`niches/healthcare-medtech.md`](./niches/healthcare-medtech.md) |
-| B2B Professional Services | [`niches/b2b-professional-services.md`](./niches/b2b-professional-services.md) |
-| HR Tech / Recruiting | [`niches/hr-tech-recruiting.md`](./niches/hr-tech-recruiting.md) |
-| Real Estate | [`niches/real-estate.md`](./niches/real-estate.md) |
-
----
-
 ## Framework Structure
 
 ```
@@ -134,22 +130,22 @@ seo-geo-framework/
 │   ├── schema-markup.md
 │   └── metrics-new-world.md
 ├── 04-scale/
-│   ├── README.md
-│   ├── monetization-funnel.md
-│   └── geo-expansion.md
-└── templates/
-    ├── seo-constitution-template.md
-    ├── money-intent-filter-template.md
-    └── pillar-brief-template.md
-├── niches/
-│   ├── financial-media-fintech.md
-│   ├── legal-compliance.md
-│   ├── saas-developer-tools.md
-│   ├── ecommerce-retail.md
-│   ├── healthcare-medtech.md
-│   ├── b2b-professional-services.md
-│   ├── hr-tech-recruiting.md
-│   └── real-estate.md
+│   └── README.md                    ← Monetisation funnel, ROI, geographic expansion
+├── templates/
+│   ├── seo-constitution-template.md
+│   ├── money-intent-filter-template.md
+│   └── pillar-brief-template.md
+├── skills/
+│   └── geo-audit/                   ← Agent skill: AI visibility audit (EN / ES / RU)
+└── niches/
+    ├── financial-media-fintech.md
+    ├── legal-compliance.md
+    ├── saas-developer-tools.md
+    ├── ecommerce-retail.md
+    ├── healthcare-medtech.md
+    ├── b2b-professional-services.md
+    ├── hr-tech-recruiting.md
+    └── real-estate.md
 ```
 
 ---
@@ -190,4 +186,4 @@ What's changed between versions → [`CHANGELOG.md`](./CHANGELOG.md)
 
 All sources, tools, and further reading → [`REFERENCES.md`](./REFERENCES.md)
 
-Key source: Ahrefs — *SEO vs GEO: What's the Difference?* → [ahrefs.com/blog/seo-vs-geo](https://ahrefs.com/blog/seo-vs-geo/) · [PDF](./references/SEO_vs_GEO_Ahrefs.pdf)
+Key source: Ahrefs — *SEO vs GEO: What's the Difference?* → [ahrefs.com/blog/seo-vs-geo](https://ahrefs.com/blog/seo-vs-geo/)

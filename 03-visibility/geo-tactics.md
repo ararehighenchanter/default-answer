@@ -4,7 +4,7 @@
 
 ---
 
-> 📚 **Source:** Ahrefs — *SEO vs GEO: What's the Difference?* → [ahrefs.com/blog/seo-vs-geo](https://ahrefs.com/blog/seo-vs-geo/) · [PDF](../references/SEO_vs_GEO_Ahrefs.pdf)
+> 📚 **Source:** Ahrefs — *SEO vs GEO: What's the Difference?* → [ahrefs.com/blog/seo-vs-geo](https://ahrefs.com/blog/seo-vs-geo/)
 > Key insight from Ahrefs: GEO goal = **get mentions**, not clicks. Visibility comes from other people's websites, not your own. SEO is the foundation; GEO is the amplification layer.
 
 ---

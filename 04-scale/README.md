@@ -100,11 +100,11 @@ Payback Period (months) =
   ──────────────────────────
   Monthly Gross Margin from Organic
 
-Example:
-  12-month investment: $12,000
-  Monthly revenue at Month 12: $8,000
-  Gross margin: 80% → $6,400/month
-  Payback: $12,000 / $6,400 = ~2 months after traction
+Example (uses the Upside row from the scenario table above):
+  Total investment to reach traction: $6,000
+  Monthly organic revenue at traction: $1,500
+  Gross margin: 80% → $1,200/month
+  Payback: $6,000 / $1,200 = 5 months after traction
 ```
 
 ---
