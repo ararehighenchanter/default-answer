@@ -17,7 +17,7 @@ The shift from SEO to SEO × GEO requires a shift in what you measure. Not becau
 | Bounce rate | Doesn't reflect content consumption depth | Time on pillar pages + email captures |
 | Total articles published | Volume without compounding value | Pillar depth score + cluster completeness |
 
-> 📚 **Source:** Ahrefs confirms this shift — SEO metrics (rankings, backlinks, traffic) vs GEO metrics (mentions & citations) → [ahrefs.com/blog/seo-vs-geo](https://ahrefs.com/blog/seo-vs-geo/) · [PDF](../references/SEO_vs_GEO_Ahrefs.pdf)
+> 📚 **Source:** Ahrefs confirms this shift — SEO metrics (rankings, backlinks, traffic) vs GEO metrics (mentions & citations) → [ahrefs.com/blog/seo-vs-geo](https://ahrefs.com/blog/seo-vs-geo/)
 
 ---
 

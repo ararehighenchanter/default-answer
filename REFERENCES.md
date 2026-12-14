@@ -10,7 +10,6 @@
 
 **Ahrefs — "SEO vs GEO: What's the Difference?"**
 - 🔗 Full article: [ahrefs.com/blog/seo-vs-geo](https://ahrefs.com/blog/seo-vs-geo/)
-- 📄 Visual summary: [`/references/SEO_vs_GEO_Ahrefs.pdf`](./references/SEO_vs_GEO_Ahrefs.pdf)
 
 ---
 
@@ -417,7 +416,7 @@ Parallel market operations with centralised content engine
 | Make | Visual automation (cloud-based) | [make.com](https://make.com) |
 | Zapier | Accessible automation | [zapier.com](https://zapier.com) |
 | OpenAI API | AI drafting (Phase 1) | [platform.openai.com](https://platform.openai.com) |
-| Ollama | Local LLM hosting (Phase 2) | [ollama.ai](https://ollama.ai) |
+| Ollama | Local LLM hosting (Phase 2) | [ollama.com](https://ollama.com) |
 | Whisper | Audio transcription | [openai.com/research/whisper](https://openai.com/research/whisper) |
 
 ---
