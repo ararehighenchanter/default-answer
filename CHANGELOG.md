@@ -6,7 +6,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
-## [1.1.0] — Unreleased
+## [1.1.0] — 2026-12-15
 
 ### Added
 - `skills/geo-audit/` — agent skill that runs an AI search visibility audit: customer-style query set (EN / ES / RU), answer log, on-site and off-site checks, 100-point scoring rubric, fix playbook linked to the framework, and a client-ready report template. Supports live, proxy (web search) and manual data modes.
@@ -62,7 +62,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - README: replaced the dated, unsourced traffic projection in "Why This Framework Exists" with a description of the current shift.
 - README: framework structure tree now matches the actual files; merged the duplicated "Who This Is For" sections.
 - `04-scale/README.md`: payback example now uses the Upside row of the scenario table, so the numbers are consistent.
-- `REFERENCES.md`: Ollama link updated to ollama.com.
+- `REFERENCES.md`: Ollama link updated to ollama.com; Businesses in ChatGPT added to GEO tools.
+- `.gitignore`: client audit files (`geo-audit-*.md`) are never committed.
 
 ### Removed
 - `references/SEO_vs_GEO_Ahrefs.pdf` — third-party content that cannot be redistributed under this repository's CC BY 4.0 licence. All references now link to the original Ahrefs article.
