@@ -1,0 +1,4 @@
+# Client audit reports and answer logs produced by the geo-audit skill
+# (geo-audit-[brand]-[date].md, geo-audit-[brand]-[date]-answers.md).
+# They contain client data and must never be committed.
+geo-audit-*.md

@@ -384,6 +384,7 @@ Parallel market operations with centralised content engine
 | Otterly.ai | AI citation monitoring | [otterly.ai](https://otterly.ai) |
 | Profound | GEO analytics | [profound.com](https://profound.com) |
 | Perplexity AI | Manual citation spot-check | [perplexity.ai](https://perplexity.ai) |
+| Businesses in ChatGPT (OpenAI Business Hub, beta since November 2026) | Claim and update a business listing in ChatGPT; 28-day insights on website mentions, clicks and discovery topics. Used by the `geo-audit` skill (check E4, monitoring) | [openai.com/business/businesses-in-chatgpt](https://openai.com/business/businesses-in-chatgpt) |
 
 ---
 
