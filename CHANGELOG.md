@@ -6,6 +6,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [Unreleased]
+
+### Changed
+- `REFERENCES.md`: two Netpeak articles on getting a brand into AI answers and on GEO added to research sources.
+
+---
+
 ## [1.1.0] — 2026-12-15
 
 ### Added

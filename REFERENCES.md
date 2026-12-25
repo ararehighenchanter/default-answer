@@ -372,6 +372,8 @@ Parallel market operations with centralised content engine
 ## SEO & GEO Research Sources
 
 - **Ahrefs Blog** — SEO, GEO, AI search impact research → [ahrefs.com/blog](https://ahrefs.com/blog)
+- **Netpeak Journal** — *Як потрапити у видачу AI та що це означає для бренду* (How to get into AI answers and what it means for a brand, in Ukrainian, January 2026) → [netpeak.net/uk/blog/…](https://netpeak.net/uk/blog/yak-potrapiti-u-vidachu-ai-ta-shcho-tse-oznachae-dlya-brendu/)
+- **Netpeak USA Blog** — *What Is GEO (Generative Engine Optimization) and Why Is It Important?* → [netpeak.us/blog/…](https://netpeak.us/blog/what-is-geo-generative-engine-optimization-and-why-is-it-important/)
 - **Google Search Central** — AI Overviews, structured data, E-E-A-T → [developers.google.com/search](https://developers.google.com/search)
 - **Semrush Blog** — industry benchmarks, conversion rates → [semrush.com/blog](https://semrush.com/blog)
 
